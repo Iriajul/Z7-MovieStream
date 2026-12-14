@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:10.0-noble@sha256:4beef5b8919dcaa2dc924233bd069257e883cc7a061e09088a97d152d6a48510
+FROM mcr.microsoft.com/dotnet/sdk:10.0-noble@sha256:90e7fd8e883c907d946b623372587fbca8c4f89e10823881f38409610c907fde
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ffmpeg curl git ca-certificates \
